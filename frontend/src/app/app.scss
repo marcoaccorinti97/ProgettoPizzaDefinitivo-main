@@ -1,0 +1,45 @@
+:host {
+	display: block;
+}
+
+.topbar {
+	background: #0f172a;
+	color: #f8fafc;
+	padding: 0.9rem 1.2rem;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.brand {
+	font-size: 1rem;
+	font-weight: 700;
+}
+
+nav {
+	display: flex;
+	align-items: center;
+	gap: 0.8rem;
+}
+
+a,
+button {
+	color: #f8fafc;
+	background: transparent;
+	border: 0;
+	text-decoration: none;
+	cursor: pointer;
+	font-weight: 600;
+}
+
+button {
+	border: 1px solid #334155;
+	padding: 0.3rem 0.6rem;
+	border-radius: 6px;
+}
+
+.content {
+	min-height: calc(100dvh - 58px);
+	background: linear-gradient(160deg, #f8fafc 0%, #e2e8f0 100%);
+	padding: 1.2rem;
+}

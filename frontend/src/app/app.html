@@ -1,0 +1,18 @@
+<header class="topbar">
+  <div class="brand">Restaurant Management</div>
+
+  <nav>
+    <a routerLink="/dashboard">Dashboard</a>
+    <a routerLink="/admin/users" *ngIf="authService.role() === 'Admin'">User Management</a>
+    <a routerLink="/reporting/daily" *ngIf="authService.role() === 'Admin' || authService.role() === 'SuperAdmin'">Reporting</a>
+    <a routerLink="/kitchen/queue" *ngIf="authService.role() === 'Kitchen' || authService.role() === 'SuperAdmin'">Kitchen Queue</a>
+    <a routerLink="/menu/availability" *ngIf="authService.role() === 'Kitchen' || authService.role() === 'SuperAdmin'">Menu Availability</a>
+    <a routerLink="/inventory/endofday" *ngIf="authService.role() === 'Kitchen' || authService.role() === 'SuperAdmin'">Inventory EOD</a>
+    <a routerLink="/login" *ngIf="!authService.isAuthenticated()">Login</a>
+    <button type="button" (click)="logout()" *ngIf="authService.isAuthenticated()">Logout</button>
+  </nav>
+</header>
+
+<main class="content">
+  <router-outlet></router-outlet>
+</main>

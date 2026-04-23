@@ -1,0 +1,23 @@
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.deps.json
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfoInputs.cache
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfo.cs
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.csproj.CoreCompileInputs.cache
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.sourcelink.json
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\refint\Restaurant.Domain.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Domain\obj\Debug\net10.0\ref\Restaurant.Domain.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.deps.json
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfoInputs.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfo.cs
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.csproj.CoreCompileInputs.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\refint\Restaurant.Domain.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\ref\Restaurant.Domain.dll

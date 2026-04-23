@@ -1,0 +1,35 @@
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.deps.json
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.pdb
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.AssemblyInfo.cs
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.sourcelink.json
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaura.93EDDBD4.Up2Date
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\refint\Restaurant.Infrastructure.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.pdb
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\ref\Restaurant.Infrastructure.dll
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.runtimeconfig.json
+C:\Users\MartinezCortezKevinJ\OneDrive - ITS Incom\Documents\Source\ITS J1\L1\ProgettoPizzaDefinitivo\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.genruntimeconfig.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.deps.json
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.runtimeconfig.json
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.pdb
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.AssemblyInfo.cs
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaura.93EDDBD4.Up2Date
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\refint\Restaurant.Infrastructure.dll
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.pdb
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.genruntimeconfig.cache
+C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Infrastructure\obj\Debug\net10.0\ref\Restaurant.Infrastructure.dll
