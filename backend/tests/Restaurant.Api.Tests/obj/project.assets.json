@@ -271,6 +271,24 @@
       "Microsoft.EntityFrameworkCore.Analyzers/10.0.5": {
         "type": "package"
       },
+      "Microsoft.EntityFrameworkCore.InMemory/10.0.5": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "10.0.5",
+          "Microsoft.Extensions.Caching.Memory": "10.0.5",
+          "Microsoft.Extensions.Logging": "10.0.5"
+        },
+        "compile": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.EntityFrameworkCore.Relational/10.0.5": {
         "type": "package",
         "dependencies": {
@@ -1679,6 +1697,21 @@
         "microsoft.entityframeworkcore.analyzers.nuspec"
       ]
     },
+    "Microsoft.EntityFrameworkCore.InMemory/10.0.5": {
+      "sha512": "zz4THzlDOrJ7fKU2YUOzQFs2LJ9DgOSr5xFXcDdoD59el73MTQLtQQOAJxQ94F4XDegyL9+2sePSQGdcU25ZxQ==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.inmemory/10.0.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll",
+        "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.xml",
+        "microsoft.entityframeworkcore.inmemory.10.0.5.nupkg.sha512",
+        "microsoft.entityframeworkcore.inmemory.nuspec"
+      ]
+    },
     "Microsoft.EntityFrameworkCore.Relational/10.0.5": {
       "sha512": "uxmFjZEAB/KbsgWFSS4lLqkEHCfXxB2x0UcbiO4e5fCRpFFeTMSx/me6009nYJLu5IKlDwO1POh++P6RilFTDw==",
       "type": "package",
@@ -2929,31 +2962,33 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Microsoft.EntityFrameworkCore.InMemory >= 10.0.5",
       "Microsoft.NET.Test.Sdk >= 17.14.1",
       "Restaurant.Api >= 1.0.0",
+      "Restaurant.Infrastructure >= 1.0.0",
       "coverlet.collector >= 6.0.4",
       "xunit >= 2.9.3",
       "xunit.runner.visualstudio >= 3.1.4"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\AccorintiMarcoMichel\\.nuget\\packages\\": {},
+    "C:\\Users\\BortolottiDavide\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\tests\\Restaurant.Api.Tests\\Restaurant.Api.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\tests\\Restaurant.Api.Tests\\Restaurant.Api.Tests.csproj",
       "projectName": "Restaurant.Api.Tests",
-      "projectPath": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\tests\\Restaurant.Api.Tests\\Restaurant.Api.Tests.csproj",
-      "packagesPath": "C:\\Users\\AccorintiMarcoMichel\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\tests\\Restaurant.Api.Tests\\obj\\",
+      "projectPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\tests\\Restaurant.Api.Tests\\Restaurant.Api.Tests.csproj",
+      "packagesPath": "C:\\Users\\BortolottiDavide\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\tests\\Restaurant.Api.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\AccorintiMarcoMichel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\BortolottiDavide\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2962,7 +2997,6 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -2970,8 +3004,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Api\\Restaurant.Api.csproj": {
-              "projectPath": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Api\\Restaurant.Api.csproj"
+            "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Api\\Restaurant.Api.csproj": {
+              "projectPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Api\\Restaurant.Api.csproj"
+            },
+            "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj"
             }
           }
         }
@@ -2993,6 +3030,10 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "Microsoft.EntityFrameworkCore.InMemory": {
+            "target": "Package",
+            "version": "[10.0.5, )"
+          },
           "Microsoft.NET.Test.Sdk": {
             "target": "Package",
             "version": "[17.14.1, )"

@@ -59,7 +59,10 @@ public sealed class EfInventoryRepository : IInventoryRepository
             .Where(x => x.RestaurantId == restaurantId)
             .Where(x => x.Status == KitchenTicketStatus.Completed)
             .Where(x => x.UpdatedAtUtc >= dayStart && x.UpdatedAtUtc < dayEnd)
-            .CountAsync(cancellationToken);
+            .Select(x => x.Description)
+            .ToListAsync(cancellationToken);
+
+        var completedTicketsCount = completedTickets.Count;
 
         var stock = await _dbContext.StockItems
             .AsNoTracking()
@@ -67,8 +70,78 @@ public sealed class EfInventoryRepository : IInventoryRepository
             .OrderBy(x => x.IngredientName)
             .ToArrayAsync(cancellationToken);
 
+        if (stock.Length == 0)
+        {
+            return Array.Empty<(StockItem Item, decimal ExpectedUsage)>();
+        }
+
+        var fallbackUsage = Math.Round(completedTicketsCount * 0.2m, 2);
+
+        var menuItems = await _dbContext.MenuItems
+            .AsNoTracking()
+            .Where(x => x.RestaurantId == restaurantId)
+            .Select(x => new { x.Id, x.Name })
+            .ToListAsync(cancellationToken);
+
+        if (menuItems.Count == 0)
+        {
+            return stock
+                .Select(x => (x, fallbackUsage))
+                .ToArray();
+        }
+
+        var completedCountsByMenuItem = new Dictionary<Guid, int>();
+        foreach (var description in completedTickets)
+        {
+            if (string.IsNullOrWhiteSpace(description))
+            {
+                continue;
+            }
+
+            var match = menuItems
+                .Where(x => description.Contains(x.Name, StringComparison.OrdinalIgnoreCase))
+                .OrderByDescending(x => x.Name.Length)
+                .FirstOrDefault();
+
+            if (match is null)
+            {
+                continue;
+            }
+
+            completedCountsByMenuItem[match.Id] = completedCountsByMenuItem.TryGetValue(match.Id, out var current)
+                ? current + 1
+                : 1;
+        }
+
+        if (completedCountsByMenuItem.Count == 0)
+        {
+            return stock
+                .Select(x => (x, fallbackUsage))
+                .ToArray();
+        }
+
+        var recipeLines = await _dbContext.RecipeLines
+            .AsNoTracking()
+            .Where(x => x.RestaurantId == restaurantId)
+            .Where(x => completedCountsByMenuItem.Keys.Contains(x.MenuItemId))
+            .ToListAsync(cancellationToken);
+
+        if (recipeLines.Count == 0)
+        {
+            return stock
+                .Select(x => (x, fallbackUsage))
+                .ToArray();
+        }
+
+        var usageByStockItem = recipeLines
+            .GroupBy(x => x.StockItemId)
+            .ToDictionary(
+                group => group.Key,
+                group => Math.Round(group.Sum(line =>
+                    line.QuantityPerPortion * completedCountsByMenuItem.GetValueOrDefault(line.MenuItemId, 0)), 2));
+
         return stock
-            .Select(x => (x, Math.Round(completedTickets * 0.2m, 2)))
+            .Select(x => (x, usageByStockItem.GetValueOrDefault(x.Id, fallbackUsage)))
             .ToArray();
     }
 }

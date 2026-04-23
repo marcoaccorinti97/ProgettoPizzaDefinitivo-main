@@ -35,11 +35,27 @@ public sealed class UsersController : ControllerBase
     [HttpPost]
     public async Task<ActionResult<StaffUserResponse>> Create([FromBody] CreateStaffUserRequest request, CancellationToken cancellationToken)
     {
+        var normalizedUsername = request.Username?.Trim() ?? string.Empty;
+        if (string.IsNullOrWhiteSpace(normalizedUsername))
+        {
+            return BadRequest(new { message = "Username is required." });
+        }
+
+        if (string.IsNullOrWhiteSpace(request.Password) || request.Password.Length < 8)
+        {
+            return BadRequest(new { message = "Password must be at least 8 characters." });
+        }
+
+        if (!Enum.IsDefined(request.Role))
+        {
+            return BadRequest(new { message = "Role is invalid." });
+        }
+
         try
         {
             var user = new StaffUser
             {
-                Username = request.Username.Trim(),
+                Username = normalizedUsername,
                 PasswordHash = _passwordHasher.Hash(request.Password),
                 Role = request.Role,
                 IsActive = true
@@ -59,6 +75,16 @@ public sealed class UsersController : ControllerBase
     [HttpPatch("{id:guid}")]
     public async Task<IActionResult> Update(Guid id, [FromBody] UpdateStaffUserRequest request, CancellationToken cancellationToken)
     {
+        if (!request.Role.HasValue && !request.IsActive.HasValue)
+        {
+            return BadRequest(new { message = "At least one field must be provided." });
+        }
+
+        if (request.Role.HasValue && !Enum.IsDefined(request.Role.Value))
+        {
+            return BadRequest(new { message = "Role is invalid." });
+        }
+
         var found = await _staffUsers.GetByIdAsync(id, cancellationToken);
         if (found is null)
         {

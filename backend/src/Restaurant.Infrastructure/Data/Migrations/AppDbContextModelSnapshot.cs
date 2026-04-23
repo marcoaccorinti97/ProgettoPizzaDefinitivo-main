@@ -134,6 +134,39 @@ namespace Restaurant.Infrastructure.Data.Migrations
                     b.ToTable("MenuItems", (string)null);
                 });
 
+            modelBuilder.Entity("Restaurant.Domain.Entities.RecipeLine", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("datetime2");
+
+                    b.Property<Guid>("MenuItemId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("QuantityPerPortion")
+                        .HasColumnType("decimal(10,2)");
+
+                    b.Property<Guid>("RestaurantId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<Guid>("StockItemId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MenuItemId");
+
+                    b.HasIndex("StockItemId");
+
+                    b.HasIndex("RestaurantId", "MenuItemId", "StockItemId")
+                        .IsUnique();
+
+                    b.ToTable("RecipeLines", (string)null);
+                });
+
             modelBuilder.Entity("Restaurant.Domain.Entities.RefreshTokenRecord", b =>
                 {
                     b.Property<string>("Token")
@@ -280,6 +313,21 @@ namespace Restaurant.Infrastructure.Data.Migrations
                         .IsUnique();
 
                     b.ToTable("StockItems", (string)null);
+                });
+
+            modelBuilder.Entity("Restaurant.Domain.Entities.RecipeLine", b =>
+                {
+                    b.HasOne("Restaurant.Domain.Entities.MenuItem", null)
+                        .WithMany()
+                        .HasForeignKey("MenuItemId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Restaurant.Domain.Entities.StockItem", null)
+                        .WithMany()
+                        .HasForeignKey("StockItemId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
                 });
 
             modelBuilder.Entity("Restaurant.Domain.Entities.Reservation", b =>

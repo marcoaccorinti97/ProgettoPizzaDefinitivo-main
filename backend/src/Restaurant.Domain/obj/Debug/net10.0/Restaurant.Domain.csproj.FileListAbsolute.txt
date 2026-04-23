@@ -21,3 +21,15 @@ C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPiz
 C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\refint\Restaurant.Domain.dll
 C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.pdb
 C:\Users\AccorintiMarcoMichel\Downloads\ProgettoPizzaDefinitivo-main\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\ref\Restaurant.Domain.dll
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.deps.json
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfoInputs.cache
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfo.cs
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.csproj.CoreCompileInputs.cache
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.sourcelink.json
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.dll
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\refint\Restaurant.Domain.dll
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.pdb
+C:\Users\BortolottiDavide\Downloads\progettopizza\ProgettoPizzaDefinitivo-main\backend\src\Restaurant.Domain\obj\Debug\net10.0\ref\Restaurant.Domain.dll

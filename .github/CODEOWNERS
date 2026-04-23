@@ -1,0 +1,12 @@
+# Global fallback owner
+* @BortolottiDavide
+
+# Backend
+/backend/ @BortolottiDavide
+
+# Frontend
+/frontend/ @BortolottiDavide
+
+# Docs and prompts
+/*.md @BortolottiDavide
+/docs/ @BortolottiDavide

@@ -3839,23 +3839,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\AccorintiMarcoMichel\\.nuget\\packages\\": {},
+    "C:\\Users\\BortolottiDavide\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj",
       "projectName": "Restaurant.Infrastructure",
-      "projectPath": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj",
-      "packagesPath": "C:\\Users\\AccorintiMarcoMichel\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\obj\\",
+      "projectPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\Restaurant.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\BortolottiDavide\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\AccorintiMarcoMichel\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\BortolottiDavide\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -3864,7 +3864,6 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -3872,8 +3871,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Domain\\Restaurant.Domain.csproj": {
-              "projectPath": "C:\\Users\\AccorintiMarcoMichel\\Downloads\\ProgettoPizzaDefinitivo-main\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Domain\\Restaurant.Domain.csproj"
+            "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Domain\\Restaurant.Domain.csproj": {
+              "projectPath": "C:\\Users\\BortolottiDavide\\Downloads\\progettopizza\\ProgettoPizzaDefinitivo-main\\backend\\src\\Restaurant.Domain\\Restaurant.Domain.csproj"
             }
           }
         }

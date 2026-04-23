@@ -18,6 +18,7 @@ public sealed class AppDbContext : DbContext
     public DbSet<KitchenTicket> KitchenTickets => Set<KitchenTicket>();
     public DbSet<MenuItem> MenuItems => Set<MenuItem>();
     public DbSet<StockItem> StockItems => Set<StockItem>();
+    public DbSet<RecipeLine> RecipeLines => Set<RecipeLine>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -106,6 +107,24 @@ public sealed class AppDbContext : DbContext
             entity.Property(x => x.Unit).HasMaxLength(20).IsRequired();
             entity.Property(x => x.UpdatedAtUtc).IsRequired();
             entity.HasIndex(x => new { x.RestaurantId, x.IngredientName }).IsUnique();
+        });
+
+        modelBuilder.Entity<RecipeLine>(entity =>
+        {
+            entity.ToTable("RecipeLines");
+            entity.HasKey(x => x.Id);
+            entity.Property(x => x.QuantityPerPortion).HasColumnType("decimal(10,2)").IsRequired();
+            entity.Property(x => x.CreatedAtUtc).IsRequired();
+            entity.HasIndex(x => new { x.RestaurantId, x.MenuItemId, x.StockItemId }).IsUnique();
+            entity.HasIndex(x => x.StockItemId);
+            entity.HasOne<MenuItem>()
+                .WithMany()
+                .HasForeignKey(x => x.MenuItemId)
+                .OnDelete(DeleteBehavior.Cascade);
+            entity.HasOne<StockItem>()
+                .WithMany()
+                .HasForeignKey(x => x.StockItemId)
+                .OnDelete(DeleteBehavior.Cascade);
         });
     }
 }

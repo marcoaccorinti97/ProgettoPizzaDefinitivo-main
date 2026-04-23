@@ -20,6 +20,10 @@ This project addresses that first step by implementing:
 - Reservation creation with capacity constraints
 - Time-limited confirmation logic
 - Administrative user management
+- Kitchen queue management
+- Menu availability management
+- End-of-day inventory review and adjustments
+- Daily KPI reporting
 
 ## 3. Objectives
 ### 3.1 Primary Objectives
@@ -29,9 +33,9 @@ This project addresses that first step by implementing:
 - Provide a usable frontend shell with protected routes and session management.
 
 ### 3.2 Secondary Objectives
-- Establish a modular codebase for later modules (kitchen, inventory, analytics).
+- Establish and deliver modular extensions for kitchen, menu, inventory, and reporting.
 - Include background processing for automatic reservation state maintenance.
-- Provide basic automated test coverage for critical reservation behavior.
+- Provide automated test coverage for reservation, kitchen, menu, inventory, and reporting behavior.
 
 ## 4. Scope
 ### 4.1 In Scope (Delivered)
@@ -39,14 +43,19 @@ This project addresses that first step by implementing:
 - JWT access and refresh token model
 - Reservation creation, confirmation, listing, and cancellation endpoints
 - Admin-only user management endpoints
+- Kitchen queue endpoints (create/list/update status)
+- Menu endpoints (public listing, full listing, create, availability toggle)
+- Inventory endpoints (item create, daily usage, stock adjustments)
+- Reporting endpoint for daily KPI aggregation
 - Angular route guards and role-based navigation visibility
 - Background service for expired pending reservations
-- Backend unit tests for reservation create/confirm scenarios
+- Backend unit tests for reservation, kitchen, menu, inventory, and reporting scenarios
 
 ### 4.2 Out of Scope for MVP
 - Full production email transport integration (SMTP queueing)
-- Advanced kitchen and inventory workflows
-- Full end-to-end UI for every backend feature
+- DiningTables domain and table-map workflow
+- Reservation pre-order flow linked to structured order items
+- Forecasting job and advanced demand analytics
 - Full DevOps hardening pipeline
 
 ## 5. Technology Stack
@@ -126,11 +135,36 @@ Confirmation endpoint behavior:
 ### 7.4 Background Processing
 A hosted background service periodically cancels expired pending reservations and logs outcomes.
 
+### 7.5 Kitchen Queue
+- Queue retrieval endpoint with role-based access.
+- Ticket creation endpoint with request validation and pending default status.
+- Ticket status transition endpoint with status validation.
+
+### 7.6 Menu Availability
+- Public menu endpoint for available items.
+- Staff endpoint for complete menu listing.
+- Creation endpoint for new menu items with input validation.
+- Availability toggle endpoint for kitchen and super-admin roles.
+
+### 7.7 Inventory End-of-Day
+- Stock item creation with validation.
+- Daily usage endpoint returning expected usage and low-stock flags.
+- Batch inventory adjustment endpoint with per-item validation.
+- Usage calculation updated to prefer recipe-driven estimation and fall back to the legacy formula (`completedTickets * 0.2`) when recipe data is missing.
+
+### 7.8 Reporting
+- Daily KPI endpoint aggregating reservations, kitchen output, menu totals, and low-stock count.
+- Access restricted to Admin and SuperAdmin roles.
+
 ## 8. Frontend Implementation Summary
 The frontend provides:
 - Login page
 - Dashboard route (authenticated)
 - Admin users route (authenticated + role-restricted)
+- Kitchen queue page (role-restricted)
+- Menu availability page (role-restricted)
+- Inventory end-of-day page (role-restricted)
+- Reporting page (role-restricted)
 - Unauthorized route
 - Dynamic top navigation based on session state and role
 - Session persistence in local storage
@@ -151,44 +185,48 @@ MVP simplification:
 - The abstraction layer is preserved, enabling later insertion of SMTP transport without controller contract changes.
 
 ## 10. Testing Strategy and Results
-Test scope currently focuses on critical reservation behavior.
+Test scope covers reservation critical paths and module-level API behavior for kitchen, menu, inventory, and reporting.
 
-Covered scenarios include:
-- Invalid reservation input
-- Capacity overflow prevention
-- Successful reservation creation behavior
-- Confirmation with unknown token
-- Confirmation with expired token
-- Confirmation success path and state transition
+Covered scenario groups include:
+- Reservation input validation, capacity guard, create and confirmation flow
+- Kitchen ticket validation, creation, and status transitions
+- Menu public filtering and availability updates
+- Inventory creation/adjustment and daily usage calculation
+- Reporting daily KPI response mapping
+- Repository-level inventory usage checks for recipe path and fallback path
 
 Current result status:
-- All implemented backend tests are passing.
+- Backend tests passing: 22/22
 
 ## 11. Results and Evaluation
 ### 11.1 What Was Achieved
 - The project reached a coherent MVP state suitable for school demonstration.
 - Core user and reservation workflows are functional and validated.
+- Kitchen, menu, inventory, and reporting modules are implemented and integrated in backend and frontend routes.
 - Architecture quality is aligned with maintainable software engineering practices.
 
 ### 11.2 Alignment With Initial Plan
 - The priority sequence (auth first, reservations second) was followed.
-- Reservation correctness and role boundaries were preserved.
-- One planned area was intentionally simplified: real SMTP queue transport.
+- Reservation correctness and role boundaries were preserved while extending operational modules.
+- One planned area remains intentionally simplified for school scope: real SMTP queue transport.
 
 ## 12. Limitations
 Current limitations to acknowledge:
 - Email transport is not production-grade yet.
-- Frontend feature coverage is intentionally minimal for MVP scope.
-- Test suite is focused rather than exhaustive.
+- Dining table map workflow is not implemented.
+- Structured pre-order flow is not implemented.
+- Forecasting and advanced analytics are not implemented.
+- Test suite is solid on core modules but not yet exhaustive end-to-end.
 - Operational hardening tasks (full CI/CD, observability, secret vaulting) remain future work.
 
 ## 13. Future Work
 Recommended continuation tasks:
 - Introduce real SMTP transport behind existing email abstraction
+- Add DiningTables domain, APIs, and host table-map UI
+- Add structured pre-order reservation flow
 - Expand integration and end-to-end test coverage
-- Complete richer frontend flows for reservations and administration
 - Add deployment automation and monitoring
-- Introduce advanced modules (kitchen workflow, inventory control, reporting)
+- Introduce forecasting and advanced demand analytics
 
 ## 14. Conclusion
 The delivered system meets the expected outcomes for a school-level MVP in full-stack engineering:
